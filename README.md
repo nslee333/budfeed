@@ -1,0 +1,1 @@
+Immediate feedback on your budget, cli tool first, then integration with a messaging app.
